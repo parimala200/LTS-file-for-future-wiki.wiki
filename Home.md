@@ -14,16 +14,23 @@ open---> add page  GITHUB  user id  email id
 
 we received invitation mail  then invitation 
 
-# create repository
+
+
+ create repository
+
+
 
 click + *symbol*
 
-#click the new repository
+click the new repository
 
   add repository name  **email id ** public click   create a repository
   create new page
 
-# visual studio code
+
+ visual studio code
+
+
 
  * fist visual studio code install
  *commant  prompt
